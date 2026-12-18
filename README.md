@@ -2,7 +2,7 @@
 
 AI & Machine Learning engineering student (Direct Second Year at **Tulsiramji Gaikwad-Patil College (TGPCET)**, Nagpur, Maharashtra, India) building **AI agents**, **local voice assistants**, and **computer vision applications**.
 
-- **Portfolio & Project Hub:** https://misbahuddin8459-create.github.io/
+- **Portfolio & Project Hub:** https://misbahuddin8459-create.github.io/card/
 - **GitHub Profile:** https://github.com/misbahuddin8459-create
 
 ---
@@ -38,4 +38,4 @@ AI & Machine Learning engineering student (Direct Second Year at **Tulsiramji Ga
 ## Links
 
 - GitHub: https://github.com/misbahuddin8459-create
-- Website: https://misbahuddin8459-create.github.io/
+- Website: https://misbahuddin8459-create.github.io/card/
